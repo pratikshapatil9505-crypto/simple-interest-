@@ -1,16 +1,14 @@
 #!/bin/bash
 
-echo "Simple Interest Calculator"
+echo "Enter the principal:"
+read p
 
-echo "Enter Principal:"
-read principal
+echo "Enter rate of interest:"
+read r
 
-echo "Enter Rate of Interest:"
-read rate
+echo "Enter time period:"
+read t
 
-echo "Enter Time Period (years):"
-read time
+si=$((p*r*t/100))
 
-simple_interest=$(echo "scale=2; ($principal * $rate * $time) / 100" | bc)
-
-echo "Simple Interest is: $simple_interest"
+echo "Simple Interest is: $si"
